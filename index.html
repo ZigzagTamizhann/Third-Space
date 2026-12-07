@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thirdspace | Making Digital Construction Accessible</title>
+  <meta name="description" content="Thirdspace is an open-BIM digital construction partner for Indian SMEs — BIM modelling, quantity take-off, 4D planning, 5D cost estimation, digital monitoring and asset handover." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="logo" aria-label="Thirdspace home">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="3" y="6" width="16" height="22" fill="none" stroke="currentColor" stroke-width="2.4"/>
+          <rect x="21" y="14" width="8" height="14" fill="none" stroke="currentColor" stroke-width="2.4" opacity=".55"/>
+          <line x1="3" y1="13" x2="19" y2="13" stroke="currentColor" stroke-width="1.6"/>
+          <line x1="3" y1="20" x2="19" y2="20" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <span>THIRDSPACE</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#demos">Demonstrations</a>
+        <a href="#technology">Technology</a>
+        <a href="#insights">Insights</a>
+        <a href="#contact" class="btn btn-sm btn-primary">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO / HOME ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Digital Construction • Open BIM • Infrastructure</p>
+          <h1>A smarter way to plan, build and monitor.</h1>
+          <p class="lead">
+            Thirdspace helps contractors and consultants make better project decisions through connected
+            digital construction workflows. We bring together open-BIM models, project planning, quantity
+            take-off, cost estimation and infrastructure monitoring in an affordable, practical approach.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">Explore Our Services</a>
+            <a href="#workflow" class="btn btn-ghost">Understand Our Workflow</a>
+          </div>
+          <p class="tagline">Open BIM. Smarter Construction. Connected Infrastructure.</p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="bim-canvas">
+            <svg class="bim-svg" viewBox="0 0 400 300" aria-hidden="true">
+              <!-- main building -->
+              <g class="bldg">
+                <rect x="60" y="40" width="150" height="220" class="b-fill"/>
+                <rect x="85" y="40" width="100" height="190" class="b-core"/>
+                <rect x="60" y="40" width="150" height="220" class="b-outline"/>
+                <line x1="60" y1="84"  x2="210" y2="84"  class="b-floor"/>
+                <line x1="60" y1="128" x2="210" y2="128" class="b-floor"/>
+                <line x1="60" y1="172" x2="210" y2="172" class="b-floor"/>
+                <line x1="60" y1="216" x2="210" y2="216" class="b-floor"/>
+                <g class="b-win">
+                  <rect x="75" y="98" width="7" height="12"/><rect x="105" y="98" width="7" height="12"/><rect x="135" y="98" width="7" height="12"/><rect x="165" y="98" width="7" height="12"/>
+                  <rect x="75" y="142" width="7" height="12"/><rect x="105" y="142" width="7" height="12"/><rect x="135" y="142" width="7" height="12"/><rect x="165" y="142" width="7" height="12"/>
+                  <rect x="75" y="230" width="7" height="12"/><rect x="105" y="230" width="7" height="12"/><rect x="135" y="230" width="7" height="12"/><rect x="165" y="230" width="7" height="12"/>
+                </g>
+                <line x1="48" y1="28" x2="236" y2="272" class="b-diag"/>
+                <line x1="236" y1="28" x2="48" y2="272" class="b-diag"/>
+              </g>
+              <!-- data stack -->
+              <g class="stack">
+                <rect x="228" y="150" width="80" height="110" class="s-fill"/>
+                <line x1="228" y1="177" x2="308" y2="177" class="s-line"/>
+                <line x1="228" y1="204" x2="308" y2="204" class="s-line"/>
+                <line x1="228" y1="231" x2="308" y2="231" class="s-line"/>
+              </g>
+              <!-- scan line -->
+              <line x1="60" y1="40" x2="210" y2="40" class="scan"/>
+            </svg>
+
+            <div class="data-card card-bim">
+              <span class="dot dot-teal"></span>
+              <div><strong>BIM MODEL</strong><small>Geometry + data</small></div>
+            </div>
+            <div class="data-card card-proj">
+              <span class="dot dot-amber"></span>
+              <div><strong>PROJECT DATA</strong><small>Time + cost + assets</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6" /></svg>
+            </div>
+            <h3>Plan with clarity</h3>
+            <p>Coordinate project information and construction sequences before work begins.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg>
+            </div>
+            <h3>Estimate with confidence</h3>
+            <p>Extract quantities and connect project information with cost planning.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </div>
+            <h3>Monitor through the lifecycle</h3>
+            <p>Explore sensor-linked model information for ongoing infrastructure monitoring.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8 12h8M12 8v8"/></svg>
+            </div>
+            <h3>Keep information open</h3>
+            <p>Use open standards to support interoperability and reduce vendor dependency.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">02 / About Us</p>
+          <h2>An open-BIM partner for Indian SMEs.</h2>
+          <p class="section-lead">
+            Thirdspace is an open-BIM digital construction partner for Indian SMEs. We help contractors and
+            consultants with project planning, costing and handover using affordable open-source tools and open
+            standards. We also integrate sensor data with digital models to monitor infrastructure throughout its lifecycle.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card vision reveal">
+            <h3>Our Vision</h3>
+            <p>
+              To make digital construction accessible to every Indian firm and ensure infrastructure is built
+              right the first time and monitored throughout its lifecycle.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <h3>Our Mission</h3>
+            <ul class="check-list">
+              <li>Provide open-standard models without vendor lock-in.</li>
+              <li>Reduce errors, costs and rework through automation.</li>
+              <li>Integrate sensor data for continuous infrastructure monitoring.</li>
+              <li>Promote safe, sustainable and reliable infrastructure.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="approach reveal">
+          <h3>Our approach</h3>
+          <p>
+            We focus on practical digital workflows that connect project information instead of treating
+            modelling, planning, costing and monitoring as separate activities. Our aim is to make useful digital
+            capabilities accessible, understandable and scalable for smaller construction businesses.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section-alt grid-bg" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">03 / Services</p>
+          <h2>Digital services across the project lifecycle.</h2>
+          <p class="section-lead">
+            Thirdspace's service offering connects design information with construction planning,
+            cost understanding and operational monitoring.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service reveal">
+            <span class="service-num">01</span>
+            <h3>BIM Modelling &amp; Coordination</h3>
+            <p>3D BIM model development, model review, model checking, clash detection and coordinated information exchange.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service-num">02</span>
+            <h3>Quantity Take-off</h3>
+            <p>Model-based extraction and review of concrete, reinforcement, excavation and formwork quantities.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service-num">03</span>
+            <h3>4D Construction Planning</h3>
+            <p>Link model elements with project activities to communicate construction sequence and time-based planning.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service-num">04</span>
+            <h3>5D Cost Estimation</h3>
+            <p>Connect quantities and project information with rates and cost assumptions to support project cost analysis.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service-num">05</span>
+            <h3>Digital Monitoring</h3>
+            <p>Demonstrate sensor-linked model information, including simulated wall-tilt and soil-moisture readings.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service-num">06</span>
+            <h3>Digital Asset Handover</h3>
+            <p>Organise as-built model information and asset data to support handover and future operations.</p>
+          </article>
+        </div>
+        <p class="note reveal">Service scope can be tailored to the project size, information available and client's requirements.</p>
+      </div>
+    </section>
+
+    <!-- ============ WORKFLOW ============ -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">04 / Our Workflow</p>
+          <h2>One connected workflow. From planning to handover.</h2>
+          <p class="section-lead">
+            Thirdspace aims to connect the information generated at each stage of a construction project so
+            that teams can make informed decisions using a coordinated digital view.
+          </p>
+        </div>
+
+        <div class="dims reveal">
+          <div class="dim"><span class="dim-big">3D</span><span class="dim-label">Model</span></div>
+          <div class="dim-arrow" aria-hidden="true"></div>
+          <div class="dim"><span class="dim-big">4D</span><span class="dim-label">Time</span></div>
+          <div class="dim-arrow" aria-hidden="true"></div>
+          <div class="dim"><span class="dim-big">5D</span><span class="dim-label">Cost</span></div>
+          <div class="dim-arrow" aria-hidden="true"></div>
+          <div class="dim dim-amber"><span class="dim-big">IoT</span><span class="dim-label">Monitor</span></div>
+        </div>
+
+        <ol class="timeline">
+          <li class="step reveal"><span class="step-idx">01</span><div><h4>3D BIM</h4><p>Develop a structured digital model</p></div><span class="step-out">3D model and model data</span></li>
+          <li class="step reveal"><span class="step-idx">02</span><div><h4>Model QA</h4><p>Review model quality and identify clashes</p></div><span class="step-out">Model checking / issue report</span></li>
+          <li class="step reveal"><span class="step-idx">03</span><div><h4>Quantities</h4><p>Extract key construction quantities</p></div><span class="step-out">Quantity take-off schedule</span></li>
+          <li class="step reveal"><span class="step-idx">04</span><div><h4>4D BIM</h4><p>Link model elements with schedule activities</p></div><span class="step-out">Construction sequence simulation</span></li>
+          <li class="step reveal"><span class="step-idx">05</span><div><h4>5D BIM</h4><p>Connect quantities with cost information</p></div><span class="step-out">Cost estimate and analysis</span></li>
+          <li class="step reveal"><span class="step-idx">06</span><div><h4>Monitoring</h4><p>Connect sensor readings with model elements</p></div><span class="step-out">Monitoring dashboard / visualisation</span></li>
+          <li class="step reveal"><span class="step-idx">07</span><div><h4>Handover</h4><p>Organise model and asset information</p></div><span class="step-out">Digital handover package</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ DEMONSTRATIONS ============ -->
+    <section class="section section-alt grid-bg" id="demos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">05 / Capabilities &amp; Demonstrations</p>
+          <h2>Show what the workflow can do.</h2>
+          <p class="section-lead">
+            Technical demonstrations based on a small residential building, showing each stage of the
+            workflow. All items below are concept demonstrations — not completed client work.
+          </p>
+        </div>
+
+        <div class="demo-filter reveal" role="tablist" aria-label="Filter demonstrations">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="model">Model</button>
+          <button class="chip" data-filter="data">Quantities &amp; Cost</button>
+          <button class="chip" data-filter="ops">Monitoring &amp; Handover</button>
+        </div>
+
+        <div class="demo-grid" id="demoGrid">
+          <article class="demo reveal" data-cat="model">
+            <span class="badge">Concept demonstration</span>
+            <h3>3D BIM model</h3>
+            <p>A simple architectural and structural model with organised elements.</p>
+          </article>
+          <article class="demo reveal" data-cat="model">
+            <span class="badge">Sample workflow</span>
+            <h3>Model checking</h3>
+            <p>A sample model review and clearly documented coordination issues.</p>
+          </article>
+          <article class="demo reveal" data-cat="data">
+            <span class="badge">Sample workflow</span>
+            <h3>Quantity extraction</h3>
+            <p>Example concrete, reinforcement, excavation and formwork schedules.</p>
+          </article>
+          <article class="demo reveal" data-cat="model">
+            <span class="badge">Concept demonstration</span>
+            <h3>4D sequence</h3>
+            <p>A short visual linking selected model elements to construction activities.</p>
+          </article>
+          <article class="demo reveal" data-cat="data">
+            <span class="badge">Sample workflow</span>
+            <h3>5D estimate</h3>
+            <p>A sample cost breakdown using stated assumptions and indicative rates.</p>
+          </article>
+          <article class="demo reveal" data-cat="ops">
+            <span class="badge badge-amber">Simulated data</span>
+            <h3>Digital monitoring</h3>
+            <p>A dashboard showing simulated wall-tilt and soil-moisture readings.</p>
+          </article>
+          <article class="demo reveal" data-cat="ops">
+            <span class="badge badge-muted">In development</span>
+            <h3>Handover</h3>
+            <p>A sample model/data package with asset information fields.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECHNOLOGY ============ -->
+    <section class="section" id="technology">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">06 / Technology</p>
+          <h2>Open by design. Practical by purpose.</h2>
+          <p class="section-lead">
+            Our technology direction is based on open standards, interoperable information and affordable tools.
+            The final software stack is selected according to project requirements, team capability and client needs.
+          </p>
+        </div>
+
+        <div class="tech-tags reveal">
+          <span>OPEN</span><span>IFC</span><span>BIM</span><span>4D/5D</span><span>GIS</span><span>DATA</span><span>IoT</span>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table class="tech-table">
+            <thead>
+              <tr><th>Area</th><th>Example technology / standard</th><th>Role</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Open BIM exchange</td><td><code>IFC</code></td><td>Interoperable model exchange</td></tr>
+              <tr><td>BIM authoring / review</td><td><code>Bonsai</code> <code>FreeCAD</code> and compatible BIM tools</td><td>Model creation and review</td></tr>
+              <tr><td>BIM data processing</td><td><code>IfcOpenShell</code> <code>Python</code></td><td>Extract and automate model data</td></tr>
+              <tr><td>Planning &amp; scheduling</td><td>Open formats and scheduling tools</td><td>Activities and time-based planning</td></tr>
+              <tr><td>Spatial information</td><td><code>QGIS</code></td><td>Location and site context</td></tr>
+              <tr><td>Data management</td><td><code>PostgreSQL</code></td><td>Structured project information</td></tr>
+              <tr><td>Monitoring visualisation</td><td><code>Grafana</code> and sensor interfaces</td><td>Display readings and trends</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note reveal">Potential technology ecosystem — tool selection is indicative.</p>
+      </div>
+    </section>
+
+    <!-- ============ INSIGHTS + DASHBOARD ============ -->
+    <section class="section section-alt grid-bg" id="insights">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">07 / Insights</p>
+          <h2>Knowledge that moves construction forward.</h2>
+          <p class="section-lead">
+            Practical articles, explainers and updates that help contractors and consultants understand
+            digital construction and openBIM.
+          </p>
+        </div>
+
+        <div class="insight-grid">
+          <article class="insight reveal">
+            <span class="insight-tag">Explainer</span>
+            <h3>OpenBIM basics</h3>
+            <p>What open standards mean for smaller construction firms.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+          <article class="insight reveal">
+            <span class="insight-tag">Workflow</span>
+            <h3>BIM quantity take-off</h3>
+            <p>How model information can support quantity extraction.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+          <article class="insight reveal">
+            <span class="insight-tag">Explainer</span>
+            <h3>Understanding 4D and 5D</h3>
+            <p>Connecting model elements with time and cost.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+          <article class="insight reveal">
+            <span class="insight-tag">Monitoring</span>
+            <h3>Digital monitoring</h3>
+            <p>How sensor information can be visualised with digital models.</p>
+            <span class="soon">Coming soon</span>
+          </article>
+        </div>
+
+        <!-- Demo dashboard -->
+        <div class="dashboard reveal" id="dashboard">
+          <div class="dash-head">
+            <div>
+              <p class="dash-title">Infrastructure Monitoring</p>
+              <p class="dash-sub">Residential building demo · Simulated sensor feed</p>
+            </div>
+            <span class="badge badge-amber"><span class="pulse"></span>Demo dashboard — simulated data</span>
+          </div>
+          <div class="dash-grid">
+            <div class="metric">
+              <p class="metric-label">Wall tilt</p>
+              <p class="metric-value"><span id="tiltVal">0.00</span><small>°</small></p>
+              <p class="metric-note">Simulated reading</p>
+              <canvas id="tiltChart" height="70"></canvas>
+            </div>
+            <div class="metric">
+              <p class="metric-label">Soil moisture</p>
+              <p class="metric-value"><span id="moistVal">0.0</span><small>%</small></p>
+              <p class="metric-note">Simulated reading</p>
+              <canvas id="moistChart" height="70"></canvas>
+            </div>
+            <div class="metric">
+              <p class="metric-label">Status</p>
+              <p class="metric-value status-ok" id="statusVal">Normal</p>
+              <p class="metric-note">Demo dashboard</p>
+              <p class="metric-meta">Last update: <span id="lastUpd">—</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-num">Contact</p>
+          <h2>Let's make digital construction more accessible.</h2>
+          <p class="section-lead">
+            Are you a contractor, consultant or infrastructure organisation exploring practical digital
+            workflows? Talk to Thirdspace about your project requirements.
+          </p>
+          <ul class="contact-list">
+            <!-- TODO: replace placeholders with real details -->
+            <li><span>Email</span><a href="mailto:hello@thirdspace.ehub.pw">hello@thirdspace.ehub.pw</a></li>
+            <li><span>Phone</span><a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li><span>Office</span><em>Address to be added</em></li>
+            <li><span>LinkedIn</span><a href="#" target="_blank" rel="noopener">Thirdspace</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <label>Name *<input type="text" name="name" required autocomplete="name" /></label>
+            <label>Organisation *<input type="text" name="organisation" required autocomplete="organization" /></label>
+          </div>
+          <div class="form-row">
+            <label>Email *<input type="email" name="email" required autocomplete="email" /></label>
+            <label><span>Phone <span class="opt">(optional)</span></span><input type="tel" name="phone" autocomplete="tel" /></label>
+          </div>
+          <label>Project type *
+            <select name="project_type" required>
+              <option value="">Select a project type</option>
+              <option>Residential building</option>
+              <option>Commercial building</option>
+              <option>Infrastructure (roads, bridges, utilities)</option>
+              <option>Industrial</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Brief project requirements *
+            <textarea name="requirements" rows="5" required placeholder="Tell us about your project and which services you're interested in."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Send Enquiry</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="logo logo-light"><span>THIRDSPACE</span></a>
+        <p>Open BIM. Smarter Construction. Connected Infrastructure.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#demos">Demonstrations</a>
+        <a href="#technology">Technology</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="copy">© <span id="year"></span> Thirdspace. Part of <a href="https://ehub.pw" target="_blank" rel="noopener">E-Hub</a>.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
