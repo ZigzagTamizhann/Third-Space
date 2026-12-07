@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demonstrations | Thirdspace</title>
+  <meta name="description" content="Concept demonstrations of the Thirdspace open-BIM workflow on a small residential building." />
+  <meta name="theme-color" content="#0f2231" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/common.css" />
+  <link rel="stylesheet" href="./css/demonstrations.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="./index.html" class="logo" aria-label="Thirdspace home">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 3 28 10v12L16 29 4 22V10Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M4 10l12 7 12-7M16 17v12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+        </svg>
+        <span>THIRDSPACE</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="./about.html">About</a>
+        <a href="./services.html">Services</a>
+        <a href="./workflow.html">Workflow</a>
+        <a href="./demonstrations.html">Demonstrations</a>
+        <a href="./technology.html">Technology</a>
+        <a href="./insights.html">Insights</a>
+        <a href="./contact.html" class="btn btn-sm btn-primary">Contact us</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="./index.html">Home</a><span>/</span>Demonstrations</nav>
+        <h1>Show what the workflow can do.</h1>
+        <p class="lead">Clearly labelled technical demonstrations based on a small residential building — one for each stage of the workflow.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="demos">
+      <div class="container">
+        
+
+        <div class="disclaimer reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <p>All items below are concept demonstrations and sample workflows — not completed client work.</p>
+        </div>
+
+        <div class="demo-filter reveal" role="group" aria-label="Filter demonstrations">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="model">Model</button>
+          <button class="chip" data-filter="data">Quantities &amp; cost</button>
+          <button class="chip" data-filter="ops">Monitoring &amp; handover</button>
+        </div>
+
+        <div class="demo-grid" id="demoGrid">
+          <article class="demo" data-cat="model"><span class="badge">Concept demonstration</span><h3>3D BIM model</h3><p>A simple architectural and structural model with organised elements.</p></article>
+          <article class="demo" data-cat="model"><span class="badge">Sample workflow</span><h3>Model checking</h3><p>A sample model review and clearly documented coordination issues.</p></article>
+          <article class="demo" data-cat="data"><span class="badge">Sample workflow</span><h3>Quantity extraction</h3><p>Example concrete, reinforcement, excavation and formwork schedules.</p></article>
+          <article class="demo" data-cat="model"><span class="badge">Concept demonstration</span><h3>4D sequence</h3><p>A short visual linking selected model elements to construction activities.</p></article>
+          <article class="demo" data-cat="data"><span class="badge">Sample workflow</span><h3>5D estimate</h3><p>A sample cost breakdown using stated assumptions and indicative rates.</p></article>
+          <article class="demo" data-cat="ops"><span class="badge badge-amber">Simulated data</span><h3>Digital monitoring</h3><p>A dashboard showing simulated wall-tilt and soil-moisture readings.</p></article>
+          <article class="demo" data-cat="ops"><span class="badge badge-muted">In development</span><h3>Handover</h3><p>A sample model/data package with asset information fields.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="monitoring">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Digital monitoring demo</p>
+          <h2>Sensor readings, linked to the model.</h2>
+          <p class="section-lead">A demonstration dashboard with simulated wall-tilt and soil-moisture readings. This is not live site monitoring.</p>
+        </div>
+        <div class="dashboard reveal" id="dashboard">
+          <div class="dash-head">
+            <div>
+              <p class="dash-title">Infrastructure monitoring</p>
+              <p class="dash-sub">Residential building demo · simulated sensor feed</p>
+            </div>
+            <span class="badge badge-amber"><span class="pulse"></span>Demo dashboard — simulated data</span>
+          </div>
+          <div class="dash-grid">
+            <div class="metric">
+              <p class="metric-label">Wall tilt</p>
+              <p class="metric-value"><span id="tiltVal">0.00</span><small>°</small></p>
+              <p class="metric-note">Simulated reading · alert above 0.60°</p>
+              <canvas id="tiltChart" height="70"></canvas>
+            </div>
+            <div class="metric">
+              <p class="metric-label">Soil moisture</p>
+              <p class="metric-value"><span id="moistVal">0.0</span><small>%</small></p>
+              <p class="metric-note">Simulated reading · alert above 35%</p>
+              <canvas id="moistChart" height="70"></canvas>
+            </div>
+            <div class="metric">
+              <p class="metric-label">Status</p>
+              <p class="metric-value status-ok" id="statusVal">Normal</p>
+              <p class="metric-note">Demo dashboard</p>
+              <p class="metric-meta">Last update: <span id="lastUpd">—</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-pair">
+        <div class="cta cta-dark reveal">
+          <h2>Have a project in mind?</h2>
+          <p>Tell us about your building or infrastructure project and the information you have. We'll suggest a practical digital workflow.</p>
+          <a href="./contact.html" class="btn btn-primary">Talk to Thirdspace</a>
+        </div>
+        <div class="cta cta-light reveal">
+          <h2>See the workflow in action</h2>
+          <p>Explore our concept demonstrations — from a 3D model to a simulated monitoring dashboard.</p>
+          <a href="./demonstrations.html" class="btn btn-dark">View demonstrations</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="./index.html" class="logo logo-light">
+            <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 3 28 10v12L16 29 4 22V10Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M4 10l12 7 12-7M16 17v12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            </svg>
+            <span>THIRDSPACE</span>
+          </a>
+          <p>An open-BIM digital construction partner for Indian SMEs. Open BIM. Smarter construction. Connected infrastructure.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Company</h2>
+          <a href="./about.html">About us</a>
+          <a href="./insights.html">Insights</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h2>Explore</h2>
+          <a href="./workflow.html">Our workflow</a>
+          <a href="./demonstrations.html">Demonstrations</a>
+          <a href="./technology.html">Technology</a>
+        </div>
+        <div class="footer-col">
+          <h2>Services</h2>
+          <a href="./services.html#s1">BIM modelling &amp; coordination</a>
+          <a href="./services.html#s2">Quantity take-off</a>
+          <a href="./services.html#s3">4D construction planning</a>
+          <a href="./services.html#s4">5D cost estimation</a>
+          <a href="./services.html#s5">Digital monitoring</a>
+          <a href="./services.html#s6">Digital asset handover</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Thirdspace. All rights reserved.</p>
+        <p>Part of <a href="https://ehub.pw" target="_blank" rel="noopener">E-Hub</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <script src="./js/common.js"></script>
+  <script src="./js/demonstrations.js"></script>
+</body>
+</html>

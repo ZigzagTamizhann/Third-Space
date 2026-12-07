@@ -1,0 +1,42 @@
+/* =========================================================
+   THIRDSPACE — workflow.html — page styles (load after common.css)
+   ========================================================= */
+
+.flow { border: 1px solid var(--line); border-radius: 20px; padding: 28px; background: #fff; box-shadow: var(--shadow); }
+.flow-track { display: flex; gap: 0; position: relative; padding-bottom: 6px; scroll-snap-type: x mandatory; }
+.flow-step { flex: 1 0 120px; scroll-snap-align: start; position: relative; background: none; border: 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0 6px 8px; color: var(--muted); }
+.flow-step::before { content: ""; position: absolute; top: 22px; left: 0; right: 0; height: 3px; background: var(--line); z-index: 0; }
+.flow-step:first-child::before { left: 50%; }
+.flow-step:last-child::before { right: 50%; }
+.flow-step.done::before { background: var(--teal); }
+.flow-step .node { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; position: relative; z-index: 1; font-family: var(--mono); font-size: 14px; background: #fff; border: 3px solid var(--line); color: var(--muted); transition: all .25s; }
+.flow-step.done .node { border-color: var(--teal); color: var(--teal-dark); }
+.flow-step.active .node { background: var(--teal); border-color: var(--teal); color: #fff; transform: scale(1.1); box-shadow: 0 0 0 6px var(--teal-soft); }
+.flow-step .lbl { font-size: 14px; font-weight: 600; white-space: nowrap; }
+.flow-step.active .lbl { color: var(--navy); }
+.flow-detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; margin-top: 22px; padding: 26px; border-radius: 14px; background: var(--grey); }
+.flow-detail h3 { font-size: 26px; margin-bottom: 6px; }
+.flow-detail .k { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+.flow-detail .v { font-size: 17px; color: var(--navy); }
+.flow-detail .out { background: #fff; border-radius: 12px; padding: 18px 20px; border-left: 4px solid var(--amber); }
+.flow-nav { display: flex; align-items: center; justify-content: flex-end; gap: 14px; margin-top: 18px; font-family: var(--mono); font-size: 14px; color: var(--muted); }
+.pt0 { padding-top: 0; }
+.dims-section { padding-bottom: 48px; }
+.dims { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.dim { width: 120px; height: 120px; border-radius: 16px; background: var(--teal-soft); border: 2px solid var(--teal); display: flex; flex-direction: column; align-items: center; justify-content: center; transition: transform .25s; }
+.dim:hover { transform: translateY(-4px) rotate(-2deg); }
+.dim-big { font-size: 34px; font-weight: 800; color: var(--navy); line-height: 1; }
+.dim-label { font-size: 13px; color: var(--teal-dark); font-weight: 600; margin-top: 6px; }
+.dim-amber { background: var(--amber-soft); border-color: var(--amber); }
+.dim-amber .dim-label { color: #9a6c14; }
+.dim-arrow { width: 36px; height: 2px; background: var(--navy); position: relative; }
+.dim-arrow::after { content: ""; position: absolute; right: -1px; top: -4px; border-left: 8px solid var(--navy); border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
+
+@media (max-width: 600px) {
+  .flow-detail { grid-template-columns: minmax(0, 1fr); }
+  .flow { padding: 20px; }
+  .flow-detail { padding: 18px; }
+  .dim { width: 86px; height: 86px; }
+  .dim-big { font-size: 26px; }
+  .dim-arrow { width: 14px; }
+}
